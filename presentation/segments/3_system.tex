@@ -1,0 +1,111 @@
+\begin{frame}{Image Acquisition Pipeline}
+
+For every object:
+
+\begin{enumerate}
+\item Illuminate using 525 nm.
+\item Capture image.
+\item Illuminate using 590 nm.
+\item Capture image.
+\item Repeat for all wavelengths.
+\end{enumerate}
+
+\vspace{0.5cm}
+
+Each object is therefore represented by seven registered images corresponding to seven illumination wavelengths ie $\{I_{525}, I_{590}, I_{624}, I_{660}, I_{700}, I_{810}, I_{940}\}$.
+Therefore we get $\forall x \in I,\; x : I \rightarrow \mathbb{R}^{7}.$
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Dataset Representation}
+\small
+
+Conventional computer vision represents each object as a single RGB image,
+where each pixel is a three-dimensional colour vector.
+
+\vspace{0.25cm}
+
+Our representation instead models every object as seven registered images,
+captured under distinct illumination wavelengths.
+
+\vspace{0.25cm}
+
+For every pixel location,
+\[
+\forall x \in I,\qquad x \in \mathbb{R}^{7},
+\]
+where the seven-dimensional vector contains the measured spectral response of
+that pixel.
+
+\vspace{0.25cm}
+
+\begin{center}
+Object $\;\downarrow\;$
+$I_{525}$ \quad
+$I_{590}$ \quad
+$I_{624}$ \quad
+$I_{660}$ \quad
+$I_{700}$ \quad
+$I_{810}$ \quad
+$I_{940}$
+\end{center}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Learning Problem}
+\small
+
+Given the spectral representation
+\[
+I : \Omega \rightarrow \mathbb{R}^{7},
+\]
+the objective is to learn a mapping
+\[
+f:\mathbb{R}^{7\times H\times W}\rightarrow\mathbb{R}^{17},
+\]
+where the output corresponds to the logits of the 17 object classes.
+
+\vspace{0.3cm}
+
+\begin{center}
+Spectral Image $\;\downarrow\;$
+Feature Extraction $\;\downarrow\;$
+Spectral Fusion $\;\downarrow\;$
+Classification $\;\downarrow\;$
+$\mathbb{R}^{17}$ $\;\downarrow\;$
+Softmax
+\end{center}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Model Development}
+
+The spectral representation is fixed by the imaging system.
+
+\vspace{0.4cm}
+
+The principal research question therefore becomes the design of an
+architecture capable of exploiting correlations across the seven spectral
+channels.
+
+\vspace{0.4cm}
+
+Candidate approaches include
+
+\begin{itemize}
+\item Shared-weight CNN feature extractors.
+\item Multi-branch convolutional architectures.
+\item Multi-input Vision Transformers.
+\item Spectral attention mechanisms.
+\item Early, intermediate and late feature fusion.
+\item Custom architectures designed specifically for spectral image representations.
+\end{itemize}
+
+\vspace{0.3cm}
+
+The final architecture will be selected empirically based on classification
+performance.
+
+\end{frame}

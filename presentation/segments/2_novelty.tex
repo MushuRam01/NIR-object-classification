@@ -1,0 +1,164 @@
+\begin{frame}{Overall System Architecture}
+
+\begin{center}
+
+Programmable LED Controller
+
+$\downarrow$
+
+Multi-Spectral Illumination
+
+$\downarrow$
+
+Target Object
+
+$\downarrow$
+
+Scientific Camera
+
+$\downarrow$
+
+Image Acquisition
+
+$\downarrow$
+
+Multi-Spectral Dataset
+
+$\downarrow$
+
+Deep Learning Pipeline
+
+$\downarrow$
+
+17-Class Object Prediction (number of classes are dependent on the use-case)
+
+\end{center}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Hardware Components}
+
+\textbf{Teledyne FLIR Grasshopper Camera}
+
+\begin{itemize}
+\item Primary NIR imaging device.
+\item High sensitivity.
+\item Low sensor noise.
+\item Accurate and repeatable image acquisition.
+\end{itemize}
+
+\vspace{0.3cm}
+
+\textbf{Raspberry Pi Camera Module V3 NoIR}
+
+\begin{itemize}
+\item Low-cost Visible and Near-Infrared imaging platform.
+\item Embedded deployment compatible.
+\item Covers transition wavelength between visible and near-infrared.
+\end{itemize}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Hardware Components}
+
+\textbf{Multi-Wavelength LED Array}
+
+Selected wavelengths:
+
+\begin{center}
+525 nm \quad
+590 nm \quad
+624 nm \quad
+660 nm \quad
+700 nm \quad
+810 nm \quad
+940 nm
+\end{center}
+
+Purpose:
+
+\begin{itemize}
+\item Narrow-band illumination.
+\item Capture wavelength-dependent reflectance.
+\item Produce repeatable spectral observations.
+\end{itemize}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Illumination Electronics}
+
+\textbf{Constant Current Driver}
+
+Component:
+
+\begin{center}
+NSI45020AT1G
+\end{center}
+
+Purpose:
+
+\begin{itemize}
+\item Constant 20 mA LED current.
+\item Stable optical intensity.
+\item Repeatable measurements.
+\item Independent of LED forward voltage variation.
+\end{itemize}
+
+\vspace{0.4cm}
+
+\textbf{MOSFET Switching Stage}
+
+\begin{itemize}
+\item Independent wavelength control.
+\item Fast switching.
+\item Camera synchronization.
+\item Future PWM brightness control.
+\end{itemize}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Power Supply}
+
+Component:
+
+\begin{center}
+Mean Well LRS-150-48\\
+48 V, 3.3 A Industrial SMPS
+\end{center}
+
+Purpose:
+
+\begin{itemize}
+\item Stable regulated power.
+\item Industrial reliability.
+\item Low output ripple.
+\item Supports all illumination channels simultaneously.
+\item Sufficient headroom for future expansion.
+\end{itemize}
+
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Illumination Architecture}
+\small
+
+Each wavelength consists of two independent LED strings.
+
+\vspace{0.3cm}
+
+\begin{center}
+48 V $\;\rightarrow\;$ 10 LEDs $\;\rightarrow\;$ NSI45020 \\[0.25cm]
+48 V $\;\rightarrow\;$ 10 LEDs $\;\rightarrow\;$ NSI45020 \\[0.25cm]
+$\downarrow$ \\[0.25cm]
+MOSFET $\;\rightarrow\;$ Ground
+\end{center}
+
+\vspace{0.3cm}
+
+Each wavelength is switched independently while maintaining constant LED current.
+
+\end{frame}

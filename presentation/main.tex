@@ -1,0 +1,62 @@
+\documentclass[aspectratio=169]{beamer}
+\usetheme{Boadilla}
+\usefonttheme{serif}
+
+\usepackage{graphicx,xcolor}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+
+% ---- Custom colour theme: rgb(97,121,185) / #6179B9 ----
+\definecolor{avartanblue}{HTML}{6179B9}
+\setbeamercolor{structure}{fg=avartanblue}
+\setbeamercolor{palette primary}{fg=white,bg=avartanblue}
+\setbeamercolor{palette secondary}{fg=white,bg=avartanblue!85!black}
+\setbeamercolor{palette tertiary}{fg=white,bg=avartanblue!70!black}
+\setbeamercolor{titlelike}{parent=palette primary}
+\setbeamercolor{frametitle}{fg=white,bg=avartanblue}
+\setbeamercolor{title}{fg=white,bg=avartanblue}
+\setbeamercolor{section in head/foot}{fg=white,bg=avartanblue}
+\setbeamercolor{author in head/foot}{fg=white,bg=avartanblue!85!black}
+\setbeamercolor{date in head/foot}{fg=white,bg=avartanblue!70!black}
+\setbeamercolor{block title}{fg=white,bg=avartanblue}
+\setbeamercolor{block body}{bg=avartanblue!8}
+\setbeamercolor{item}{fg=avartanblue}
+
+\AtBeginSection[]{
+  \begin{frame}{Outline}
+    \large
+    \vspace{-0.2cm}
+    \tableofcontents[currentsection]
+  \end{frame}
+}
+
+\title[Multi-Spectral Object Classification]{Discrete Multi-Spectral Imaging System\\for Visible and  Near-Infrared Object Classification}
+\author[Aarush Ram Anandh, Harini Premkumar]{Aarush Ram Anandh \and Harini Premkumar}
+\institute[]{Avartan Labs}
+\date{\today}
+
+\titlegraphic{
+  \includegraphics[height=1.8cm,keepaspectratio]{/home/mushu/GitHub/NIR-object-classification/presentation/avartan_logo.jpg}
+  }
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+
+\section{Introduction \& Objectives}
+\input{segments/1_intro}
+
+\section{System Architecture \& Hardware}
+\input{segments/2_novelty}
+
+\section{Data Acquisition \& Learning}
+\input{segments/3_system}
+
+\section{Contributions \& Progress}
+\input{segments/4_conclude}
+
+\end{document}

@@ -1,0 +1,147 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{BGVW{\etalchar{+}}25}
+
+\bibitem[AKS24]{agarwal2024colorstyle}
+Aishwarya Agarwal, Srikrishna Karanam, and Balaji~Vasan Srinivasan,
+  \emph{Training-free color-style disentanglement for constrained text-to-image
+  synthesis}, 2024, arXiv:2024.
+
+\bibitem[ALHM25]{aharoni2025palette}
+Ido Aharoni, Omer Levi, Shai Hassid, and Tomer Michaeli, \emph{Palette-aligned
+  image diffusion}, 2025, arXiv:2025.
+
+\bibitem[BGVW{\etalchar{+}}25]{butt2025gencolorbench}
+Muhammad~Atif Butt, Alexandra Gomez-Villa, Tao Wu, Javier Vazquez-Corral, Joost
+  Van De~Weijer, and Kai Wang, \emph{Gencolorbench: Improving color fidelity in
+  text-to-image generation}, 2025.
+
+\bibitem[CKM{\etalchar{+}}22]{chung2022dps}
+Hyungjin Chung, Jeongsol Kim, Michael~T. McCann, Marc~L. Klasky, and Jong~Chul
+  Ye, \emph{Diffusion posterior sampling for general noisy inverse problems}.
+
+\bibitem[CSY22]{chung2023dps}
+Hyungjin Chung, Jong-Chul Sim, and Jong~Chul Ye, \emph{Diffusion posterior
+  sampling for general noisy inverse problems}, arXiv preprint arXiv:2209.14687
+  (2022).
+
+\bibitem[CZSY24]{cao2024survey}
+Pu~Cao, Feng Zhou, Qing Song, and Lu~Yang, \emph{Controllable generation with
+  text-to-image diffusion models: A survey}, 2024.
+
+\bibitem[DCLT19]{devlin2019bert}
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova, \emph{Bert:
+  Pretraining of deep bidirectional transformers for language understanding},
+  NAACL-HLT, 2019.
+
+\bibitem[DN21a]{dhariwal2021diffusion}
+Prafulla Dhariwal and Alexander Nichol, \emph{Diffusion models beat gans on
+  image synthesis}, Advances in Neural Information Processing Systems
+  (NeurIPS), 2021.
+
+\bibitem[DN21b]{dhariwal2021gans}
+Prafulla Dhariwal and Alexander~Quinn Nichol, \emph{Diffusion models beat gans
+  on image synthesis}, NeurIPS, 2021.
+
+\bibitem[HJA20]{ho2020ddpm}
+Jonathan Ho, Ajay Jain, and Pieter Abbeel, \emph{Denoising diffusion
+  probabilistic models}, 2020.
+
+\bibitem[HMT{\etalchar{+}}22]{hertz2022prompt}
+Amir Hertz, Ron Mokady, Jay Tenenbaum, Kfir Aberman, Yael Pritch, and Daniel
+  Cohen-Or, \emph{Prompt-to-prompt image editing with cross attention control},
+  arXiv preprint arXiv:2208.01626 (2022).
+
+\bibitem[HS22a]{ho2022classifierfree}
+Jonathan Ho and Tim Salimans, \emph{Classifier-free diffusion guidance}, arXiv
+  preprint arXiv:2207.12598 (2022).
+
+\bibitem[HS22b]{ho2022cfg}
+\bysame, \emph{Classifier-free diffusion guidance}, 2022.
+
+\bibitem[II19]{iso2019lab}
+{International Organization for Standardization} and {International Commission
+  on Illumination (CIE)}, \emph{Colorimetry — part 4: Cie 1976 l*a*b* colour
+  space (iso/cie 11664-4:2019)}, 2019.
+
+\bibitem[{Int}14]{icc2014srgb}
+{International Color Consortium (ICC)}, \emph{srgb color space profile
+  (srgb2014 and related profile/transfer specification materials)}, 2014,
+  Accessed via ICC profile registry.
+
+\bibitem[KEES22]{kawar2022ddrm}
+Bahjat Kawar, Michael Elad, Stefano Ermon, and Jiaming Song, \emph{Denoising
+  diffusion restoration models}, 2022.
+
+\bibitem[LDTVG22]{lugmayr2022repaint}
+Andreas Lugmayr, Martin Danelljan, Radu Timofte, and Luc Van~Gool,
+  \emph{Repaint: Inpainting using denoising diffusion probabilistic models},
+  arXiv preprint arXiv:2201.09865 (2022).
+
+\bibitem[LLG25]{lobashev2025sliced}
+Alexander Lobashev, Maria Larchenko, and Dmitry Guskov, \emph{Color conditional
+  generation with sliced-wasserstein guidance}, NeurIPS, 2025.
+
+\bibitem[ND21]{nichol2021improved}
+Alexander~Quinn Nichol and Prafulla Dhariwal, \emph{Improved denoising
+  diffusion probabilistic models}, 2021.
+
+\bibitem[NDR{\etalchar{+}}21]{nichol2021glide}
+Alexander~Quinn Nichol, Prafulla Dhariwal, Aditya Ramesh, Pranav Shyam, Pamela
+  Mishkin, Bob McGrew, Ilya Sutskever, and Mark Chen, \emph{Glide: Towards
+  photorealistic image generation and editing with text-guided diffusion
+  models}, 2021.
+
+\bibitem[RBL{\etalchar{+}}22]{rombach2021ldm}
+Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Bj{"o}rn
+  Ommer, \emph{High-resolution image synthesis with latent diffusion models},
+  CVPR, 2022.
+
+\bibitem[RKH{\etalchar{+}}21]{radford2021clip}
+Alec Radford, Jong~Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh,
+  Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark,
+  Gretchen Krueger, and Ilya Sutskever, \emph{Learning transferable visual
+  models from natural language supervision}, 2021.
+
+\bibitem[RMP{\etalchar{+}}20]{riba2020kornia}
+Edgar Riba, Dmytro Mishkin, Daniel Ponsa, Ethan Rublee, and Gary Bradski,
+  \emph{Kornia: An open source differentiable computer vision library for
+  pytorch}, WACV, 2020.
+
+\bibitem[RU00]{rockafellar2000cvar}
+R.~Tyrrell Rockafellar and Stanislav Uryasev, \emph{Optimization of conditional
+  value-at-risk}, Journal of Risk \textbf{2} (2000), no.~3, 21--41.
+
+\bibitem[SME20]{song2020ddim}
+Jiaming Song, Chenlin Meng, and Stefano Ermon, \emph{Denoising diffusion
+  implicit models}, 2020.
+
+\bibitem[SSDK{\etalchar{+}}20]{song2020sde}
+Yang Song, Jascha Sohl-Dickstein, Diederik~P. Kingma, Abhishek Kumar, and
+  Stefano Ermon, \emph{Score-based generative modeling through stochastic
+  differential equations}, 2020.
+
+\bibitem[TBDM22]{tumanyan2022plug}
+Narek Tumanyan, Shai Bagon, Tali Dekel, and Tomer Michaeli, \emph{Plug-and-play
+  diffusion features for text-driven image-to-image translation}, arXiv
+  preprint arXiv:2211.12572 (2022).
+
+\bibitem[VF23]{vavilala2023palette}
+Vaibhav Vavilala and David Forsyth, \emph{Applying a color palette with local
+  control using diffusion models}, 2023.
+
+\bibitem[WYZ22]{wang2022nullspace}
+Yinhuai Wang, Jiwen Yu, and Jian Zhang, \emph{Denoising diffusion null-space
+  model for inverse problems}, 2022.
+
+\bibitem[ZRA23]{zhang2023controlnet}
+Lvmin Zhang, Anyi Rao, and Maneesh Agrawala, \emph{Adding conditional control
+  to text-to-image diffusion models}, 2023.
+
+\end{thebibliography}

@@ -1,0 +1,4 @@
+\beamer@sectionintoc {1}{Introduction \& Objectives}{2}{0}{1}
+\beamer@sectionintoc {2}{System Architecture \& Hardware}{5}{0}{2}
+\beamer@sectionintoc {3}{Data Acquisition \& Learning}{12}{0}{3}
+\beamer@sectionintoc {4}{Contributions \& Progress}{17}{0}{4}
